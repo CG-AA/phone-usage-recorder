@@ -114,3 +114,7 @@ To try a rule change on real data, export the raw log from the phone and run `PH
 | `ExportStore.kt` | Writes into `Documents/PhoneUsage` through MediaStore (no storage permission needed). Remembers the files it made, so a ` (1)` copy after a reinstall is made once and then reused. |
 | `HarvestWorker.kt` | The 12-hour WorkManager schedule. Android picks the exact time and may delay a run while the phone is idle. |
 | `MainActivity.kt` | The status screen and the export buttons. |
+
+## License
+
+MIT. See `LICENSE`.
